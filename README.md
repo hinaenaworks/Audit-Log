@@ -19,4 +19,4 @@
 
 ## Contact
 - [X (Twitter): @hinaenaworks](https://twitter.com/hinaenaworks)
-- [Technical Blog (Zenn): zenn.dev/hinaenaworks](https://zenn.dev/hinaenaworks)
+- [Technical Blog (Zenn): zenn.dev/hinaenaworks](https://zenn.dev/hinaena)
